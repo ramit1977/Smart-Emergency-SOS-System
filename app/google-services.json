@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "728511949401",
+    "project_id": "emergencysafetysystem",
+    "storage_bucket": "emergencysafetysystem.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:728511949401:android:47e7d3f56689930289df48",
+        "android_client_info": {
+          "package_name": "com.example.emergencysafetyapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBkPW2zu5GOZKCLjX3AS3GAXjA00OLqZik"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
