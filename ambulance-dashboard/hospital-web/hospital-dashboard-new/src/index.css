@@ -1,0 +1,14 @@
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  background: #e2e8f0;
+}
+
+* {
+  box-sizing: border-box;
+}
